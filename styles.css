@@ -8,7 +8,7 @@
 body {
     font-family: "Oswald", sans-serif;
     line-height: 1.6;
-    background-color: #7893c9;
+    background: url(https://i.pinimg.com/1200x/eb/3a/05/eb3a05f48e8d7e13fcc6f8c21a85200f.jpg);
     color: rgb(253, 253, 253);
 }
 
@@ -24,22 +24,23 @@ h1 {
     /* margin-left: 600px; */
     text-align: center;
 }
-nav{
+
+nav {
     display: flex;
     justify-content: center;
-    
+
 }
 
 nav ul {
     list-style: none;
     display: flex;
-    gap: 7rem; 
+    gap: 7rem;
 }
 
 a {
     color: #fff;
     text-decoration: none;
-    
+
 }
 
 nav a:hover {
@@ -56,16 +57,17 @@ main {
 
 section,
 aside {
-    background: #151921;
+    background: transparent;
+    backdrop-filter: blur(15px);
     padding: 1rem;
     border-radius: 8px;
-    box-shadow: 0 2px 4px black;
+    box-shadow: 0 2px 4px rgba(63, 60, 60, 0.664);
 }
 
 article {
-    margin-bottom: 1rem;
+    margin-top: 35px;
     padding: 1rem;
-    border-left: 4px solid #151921a4;
+    border-left: 4px solid #15192141;
     background: #7893c9c7;
     border-radius: 4px;
     box-shadow: 0 2px 4px rgb(13, 31, 58);
@@ -96,8 +98,18 @@ article img {
     height: 201px;
     width: 194;
 }
+
 #psplus {
     width: 700px;
     height: 275px;
     justify-content: center;
+}
+
+body img {
+    border-radius: 10px;
+    box-shadow: 2px 2px 3px 2px #200a7757;
+}
+
+body img:hover {
+    transform: scale(1.02);
 }
